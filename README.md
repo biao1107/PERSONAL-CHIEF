@@ -1,2 +1,0 @@
-# PERSONAL-CHIEF
-ChefAI·智能美食助手
