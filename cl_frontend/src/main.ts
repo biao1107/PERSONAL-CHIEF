@@ -656,7 +656,7 @@ function renderPreviewGallery(images: PreviewImage[]) {
         <figure class="preview-card">
           <img class="preview-card-image" src="${escapeHtml(image.src)}" alt="${escapeHtml(alt)}" loading="lazy" referrerpolicy="no-referrer" />
           <figcaption class="preview-card-caption">${escapeHtml(alt)}</figcaption>
-          <a class="preview-card-link" href="${escapeHtml(image.src)}" target="_blank" rel="noreferrer">????</a>
+          <a class="preview-card-link" href="${escapeHtml(image.src)}" target="_blank" rel="noreferrer">查看原图</a>
         </figure>
       `
     })
