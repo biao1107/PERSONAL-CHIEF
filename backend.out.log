@@ -1,0 +1,131 @@
+INFO:     127.0.0.1:45859 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45947 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45947 - "GET /_next/static/media/797e433ab948586e-s.p.dbea232f.woff2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45946 - "GET /_next/static/media/caa3a2e1cccd8315-s.p.853070df.woff2 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45947 - "GET /_next/static/chunks/c13dc4b283c0c8d9.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45951 - "GET /_next/static/chunks/a488c2c9c34cd270.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45952 - "GET /_next/static/chunks/7de9141b1af425c3.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45953 - "GET /_next/static/chunks/9e3c95a2ab12c7c1.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45954 - "GET /_next/static/chunks/turbopack-c23a98272a4b92c4.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45946 - "GET /_next/static/chunks/2c55f5ecc7974221.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45951 - "GET /_next/static/chunks/634965961aebb464.js HTTP/1.1" 304 Not Modified
+2026-06-02 14:57:45,708 - INFO - personal_chief - 获取历史消息，thread_id: 9e3e2c9a-20f8-451c-8fc0-d80c3d2a549f
+INFO:     127.0.0.1:45949 - "GET /api/v1/chat/messages?thread_id=9e3e2c9a-20f8-451c-8fc0-d80c3d2a549f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45951 - "GET /favicon.ico?favicon.0b3bf435.ico HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:47933 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48167 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48167 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48165 - "GET /api/v1/oss/presign?filename=1780384189201.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48165 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:09:50,059 - INFO - personal_chief - [用户]: 可以做什么菜, image: https://my-chief.oss-cn-beijing.aliyuncs.com/1780384189201.jpg, thread_id: 8050cd3f-ed0d-451d-a3d1-c0f7e3bb816d
+2026-06-02 15:10:02,414 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 15:10:12,572 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:48467 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:11:28,257 - INFO - personal_chief - [用户]: 提供第一道菜的详细介绍及成品, image: , thread_id: 8050cd3f-ed0d-451d-a3d1-c0f7e3bb816d
+2026-06-02 15:11:29,973 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 15:11:41,410 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:48653 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:12:52,305 - INFO - personal_chief - [用户]: 要展示成品图, image: , thread_id: 8050cd3f-ed0d-451d-a3d1-c0f7e3bb816d
+2026-06-02 15:12:56,254 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:50724 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50725 - "GET /openapi.json HTTP/1.1" 200 OK
+2026-06-02 15:25:29,261 - INFO - personal_chief - 获取历史消息，thread_id: 8050cd3f-ed0d-451d-a3d1-c0f7e3bb816d
+INFO:     127.0.0.1:50777 - "GET /api/v1/chat/messages?thread_id=8050cd3f-ed0d-451d-a3d1-c0f7e3bb816d HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50776 - "GET /api/v1/oss/presign?filename=test.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50778 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:25:29,270 - INFO - personal_chief - [用户]: ?????????????, image: None, thread_id: test-thread-codex-frontend
+2026-06-02 15:25:30,271 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 15:29:07,849 - INFO - personal_chief - 获取历史消息，thread_id: codex-empty-thread
+INFO:     127.0.0.1:51245 - "GET /api/v1/chat/messages?thread_id=codex-empty-thread HTTP/1.1" 200 OK
+2026-06-02 15:29:07,862 - INFO - personal_chief - 清空历史消息，thread_id: codex-empty-thread
+INFO:     127.0.0.1:51246 - "DELETE /api/v1/chat/messages?thread_id=codex-empty-thread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54188 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54188 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+2026-06-02 15:46:25,876 - INFO - personal_chief - 获取历史消息，thread_id: codex-ui-test-thread
+INFO:     127.0.0.1:54611 - "GET /api/v1/chat/messages?thread_id=codex-ui-test-thread HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54612 - "GET /api/v1/oss/presign?filename=codex-test.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54531 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54531 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54531 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54694 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:46:51,066 - INFO - personal_chief - [用户]: ???????????????????????, image: None, thread_id: codex-ui-stream-thread
+2026-06-02 15:46:52,280 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54902 - "GET /api/v1/oss/presign?filename=codex-e2e-1780386438718.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54905 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:47:19,359 - INFO - personal_chief - [用户]: ????????????????????????????????????, image: https://my-chief.oss-cn-beijing.aliyuncs.com/codex-e2e-1780386438718.jpg, thread_id: codex-ui-image-thread
+2026-06-02 15:47:20,459 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-06-02 15:47:20,655 - ERROR - personal_chief - 
+[错误]: Error code: 400 - {'error': {'message': '<400> InternalError.Algo.InvalidParameter: The image format is illegal and cannot be opened', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_parameter_error'}, 'id': 'chatcmpl-904a8744-85b5-9080-8185-b342a3fe42b4', 'request_id': '904a8744-85b5-9080-8185-b342a3fe42b4'}
+2026-06-02 15:47:35,199 - INFO - personal_chief - 获取历史消息，thread_id: codex-ui-image-thread
+INFO:     127.0.0.1:54993 - "GET /api/v1/chat/messages?thread_id=codex-ui-image-thread HTTP/1.1" 200 OK
+2026-06-02 15:49:11,834 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3fc22e80-672c-45b3-984d-9a8e6551e0ed
+INFO:     127.0.0.1:55361 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3fc22e80-672c-45b3-984d-9a8e6551e0ed HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55635 - "GET /api/v1/oss/presign?filename=1780386592322-true.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55637 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:49:53,073 - INFO - personal_chief - [用户]: 可以做什么菜, image: https://my-chief.oss-cn-beijing.aliyuncs.com/1780386592322-true.jpg, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 15:49:54,860 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 15:50:07,806 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 15:55:31,466 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:57220 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+2026-06-02 15:58:59,323 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:58013 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58167 - "GET /api/v1/oss/presign?filename=1780387158079-true.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 15:59:18,728 - INFO - personal_chief - [用户]: 有什么菜, image: https://my-chief.oss-cn-beijing.aliyuncs.com/1780387158079-true.jpg, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 15:59:20,948 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 15:59:35,119 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 15:59:47,854 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58668 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:00:43,893 - INFO - personal_chief - [用户]: 详细介绍第一道菜, image: None, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 16:00:46,602 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 16:06:03,871 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:59925 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+2026-06-02 16:06:36,419 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:1138 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+2026-06-02 16:06:36,432 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:1140 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+2026-06-02 16:07:57,420 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:1644 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+2026-06-02 16:08:21,662 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:1802 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+2026-06-02 16:09:24,664 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:2177 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2304 - "GET /api/v1/oss/presign?filename=1780387776040-true.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2307 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:09:36,822 - INFO - personal_chief - [用户]: , image: https://my-chief.oss-cn-beijing.aliyuncs.com/1780387776040-true.jpg, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 16:09:39,669 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:2940 - "GET /api/v1/oss/presign?filename=1780387875982-9390.jpg_wh860.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:2948 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:11:16,736 - INFO - personal_chief - [用户]: 做什么菜, image: https://my-chief.oss-cn-beijing.aliyuncs.com/1780387875982-9390.jpg_wh860.jpg, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 16:11:18,729 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 16:11:33,973 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 16:14:43,291 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:4023 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+2026-06-02 16:15:08,031 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:4242 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:4448 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:15:34,636 - INFO - personal_chief - [用户]: 纤细介绍第1道菜, image: None, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 16:15:48,158 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 16:26:45,354 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:6508 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6655 - "GET /api/v1/oss/presign?filename=1780388823245-true.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:6657 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:27:04,616 - INFO - personal_chief - [用户]: 今天吃什么菜, image: https://my-chief.oss-cn-beijing.aliyuncs.com/1780388823245-true.jpg, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 16:27:10,137 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 16:27:24,921 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:7197 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:28:39,971 - INFO - personal_chief - [用户]: 详细介绍第2道菜, image: None, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 16:28:52,204 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:7879 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:31:38,493 - INFO - personal_chief - [用户]: 展示成品图, image: None, thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+2026-06-02 16:31:44,207 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 16:37:16,360 - INFO - personal_chief - 获取历史消息，thread_id: chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55
+INFO:     127.0.0.1:9088 - "GET /api/v1/chat/messages?thread_id=chefai-thread-3999086f-541b-4730-a6a4-66dfbcdc2e55 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9493 - "GET /api/v1/oss/presign?filename=1780389511456-9390.jpg_wh860.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:9516 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:38:32,010 - INFO - personal_chief - [用户]: 今天吃什么, image: https://my-chief.oss-cn-beijing.aliyuncs.com/1780389511456-9390.jpg_wh860.jpg, thread_id: chefai-thread-2db5bbfb-4127-4f3a-93ed-3d1c36b0257b
+2026-06-02 16:38:34,791 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-02 16:38:45,428 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:9941 - "POST /api/v1/chat/stream HTTP/1.1" 200 OK
+2026-06-02 16:40:01,428 - INFO - personal_chief - [用户]: 详细介绍top3, image: None, thread_id: chefai-thread-2db5bbfb-4127-4f3a-93ed-3d1c36b0257b
+2026-06-02 16:40:05,388 - INFO - httpx - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
